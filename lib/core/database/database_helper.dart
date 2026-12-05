@@ -31,7 +31,7 @@ class DatabaseHelper {
         gestational_week INTEGER,
         pregestational_weight REAL,
         gained_weight REAL,
-        result_code TEXT NOT NOT NULL,
+        result_code TEXT NOT NULL,
         first_name TEXT,
         last_name TEXT,
         document_id TEXT,
